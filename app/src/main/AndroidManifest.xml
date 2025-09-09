@@ -1,0 +1,43 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.ecommerce">
+
+    <!-- Add this permission to allow network access -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:label="SK"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GarmentStore">
+
+        <!-- Admin and User Dashboards -->
+        <activity android:name=".AdminDashboardActivity" />
+        <activity android:name=".UserDashboardActivity" />
+
+        <!-- Product Add/Edit -->
+        <activity android:name=".AddProductActivity" />
+        <activity android:name=".ProductDetailActivity"/>
+        <activity android:name=".CartActivity"/>
+        <activity android:name=".OrderConfirmationActivity" />
+        <activity android:name=".MyOrdersActivity" />
+        <activity android:name=".AdminViewProductsActivity" />
+        <activity android:name=".UpdateProductActivity" />
+        <activity android:name=".WishlistActivity" />
+        <!-- User Account -->
+        <activity android:name=".MyAccountActivity" />
+
+        <!-- Authentication -->
+        <activity android:name=".RegisterActivity" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+</manifest>

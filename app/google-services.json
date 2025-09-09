@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "597947861276",
+    "project_id": "garmentstore-86374",
+    "storage_bucket": "garmentstore-86374.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:597947861276:android:a4495a645eaf62f21452d9",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "597947861276-03lnu4hpv1ij2fuss0ugg2utbvq60e1d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ecommerce",
+            "certificate_hash": "0ebe6b1d2270dced56e96a02e50457045d59e16d"
+          }
+        },
+        {
+          "client_id": "597947861276-gintd9ql9ujdsda4vns1ss89keukndfg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHj2HjaUbBAMgTPcL9aHfPyuJH9RA1Vlk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "597947861276-gintd9ql9ujdsda4vns1ss89keukndfg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
