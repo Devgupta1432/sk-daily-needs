@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.ecommerce'
+    namespace 'com.example.skdailyneeds'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.example.ecommerce"
+        applicationId "com.example.skdailyneeds"
         minSdk 24
         targetSdk 34
         versionCode 1
@@ -17,10 +17,23 @@ android {
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    signingConfigs {
+        debug {
+            storeFile file('../sk-keystore.jks')
+            storePassword 'password123'
+            keyAlias 'sk-key'
+            keyPassword 'password123'
+        }
+    }
+
     buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+        }
         release {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.debug
         }
     }
 

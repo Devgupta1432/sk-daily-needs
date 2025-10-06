@@ -1,4 +1,4 @@
-package com.example.ecommerce;
+package com.example.skdailyneeds;
 
 import android.os.Bundle;
 import android.widget.*;

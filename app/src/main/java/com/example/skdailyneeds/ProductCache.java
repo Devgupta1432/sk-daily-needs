@@ -1,4 +1,4 @@
-package com.example.ecommerce;
+package com.example.skdailyneeds;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,4 +1,4 @@
-package com.example.ecommerce;
+package com.example.skdailyneeds;
 
 import android.content.Context;
 import android.view.LayoutInflater;

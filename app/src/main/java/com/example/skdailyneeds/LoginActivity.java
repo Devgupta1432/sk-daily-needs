@@ -1,4 +1,4 @@
-package com.example.ecommerce;
+package com.example.skdailyneeds;
 
 import android.app.Activity;
 import android.content.Intent;
@@ -93,7 +93,7 @@ public class LoginActivity extends Activity {
                 GoogleSignInAccount account = task.getResult(ApiException.class);
                 firebaseAuthWithGoogle(account.getIdToken());
             } catch (ApiException e) {
-                Toast.makeText(this, "Google Sign-In failed: " + e.getMessage(), Toast.LENGTH_LONG).show();
+                Toast.makeText(this, "Google Sign-In failed. Error code: " + e.getStatusCode() + ", Message: " + e.getMessage(), Toast.LENGTH_LONG).show();
             }
         }
     }
